@@ -2,6 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Ahmed Isameldin - Telecom Engineer, Network Engineer, NOC Engineer">
 
+<img src="assets/typing.svg" width="100%" alt="Telecom Engineer, Network Engineer, NOC Engineer, Hytera DMR Systems">
 
 <br>
 
@@ -14,7 +15,7 @@
 
 ```yaml
 name: Ahmed Isameldin
-role: Telecom Engineer | Network Engineer | NOC Specialist | System Administrator
+role: Telecom Engineer | Network Engineer | NOC Engineer | System Administrator
 focus:
   - Network operations
   - Digital radio communications
