@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Ahmed Isameldin - Telecom Engineer, Network Engineer, NOC Specialist">
+<img src="assets/header.svg" width="100%" alt="Ahmed Isameldin - Telecom Engineer, Network Engineer, NOC Engineer">
 
-<img src="assets/typing.svg" width="100%" alt="Telecom Engineer, Network Engineer, NOC Specialist, Hytera DMR Systems">
 
 <br>
 
