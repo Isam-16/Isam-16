@@ -1,27 +1,38 @@
-# Ahmed Isameldin
+<div align="center">
 
-**Network Engineer | CCNP Enterprise | NOC Operations | Network Automation & SD-WAN**
+<img src="assets/header.svg" width="100%" alt="Ahmed Isameldin - Telecom Engineer, Network Engineer, NOC Specialist">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/ahmed-isameldin-1629341a2)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmedisamuldeen@gmail.com)
+<img src="assets/typing.svg" width="100%" alt="Telecom Engineer, Network Engineer, NOC Specialist, Hytera DMR Systems">
+
+<br>
+
+<a href="https://www.linkedin.com/in/ahmed-isameldin-1629341a2"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:ahmedisamuldeen@gmail.com"><img src="assets/email.svg" alt="Email"></a>
+
+</div>
 
 ## About Me
 
-I am a telecom and network engineer focused on the operation, maintenance and troubleshooting of mission-critical communication systems and IT infrastructure. My work spans network operations and digital radio communications.
+```yaml
+name: Ahmed Isameldin
+role: Telecom Engineer | Network Engineer | NOC Specialist | System Administrator
+focus:
+  - Network operations
+  - Digital radio communications
+  - Mission-critical systems and IT infrastructure
+contact: ahmedisamuldeen@gmail.com
+```
 
 ## Technical Expertise
 
-| Domain | Technologies |
-|---|---|
-| Radio Communications | Hytera DMR, DMR Trunking, VHF/UHF Systems |
-| Enterprise Networking | Routing and Switching, Enterprise Network Design |
-| Network Operations | NOC Monitoring, Incident Management, Preventive Maintenance |
-| Systems | System Administration, IT Infrastructure |
+<div align="center">
+<img src="assets/badges.svg" width="100%" alt="Networking: Routing and Switching, Enterprise Network Design, Cisco, Fortinet. Radio: Hytera DMR, DMR Trunking, VHF/UHF. Operations and Systems: NOC Monitoring, Incident Management, Preventive Maintenance, System Administration.">
+</div>
 
 ## Certifications
 
-- Cisco Certified Network Associate (CCNA)
 - Cisco Certified Network Professional (CCNP) Enterprise
+- Cisco Certified Network Associate (CCNA)
 - Fortinet Network Security Expert: NSE 1, NSE 2, NSE 3
 
 ## Currently Learning
@@ -30,7 +41,4 @@ I am a telecom and network engineer focused on the operation, maintenance and tr
 - SD-WAN
 - SD-Access
 
-## Contact
-
-- Email: [ahmedisamuldeen@gmail.com](mailto:ahmedisamuldeen@gmail.com)
-- LinkedIn: [Ahmed Isameldin](https://www.linkedin.com/in/ahmed-isameldin-1629341a2)
+<img src="assets/footer.svg" width="100%" alt="">
